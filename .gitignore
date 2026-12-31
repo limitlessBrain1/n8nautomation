@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+*.local
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Build & platform outputs
+dist/
+frontend/dist/
+.vercel/
+coverage/
+
+# Runtime persisted backend data
+backend/data/
+backend/data/*
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
